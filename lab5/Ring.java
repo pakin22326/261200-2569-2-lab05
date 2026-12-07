@@ -5,11 +5,7 @@ public class Ring implements Accessory {
     private int strBonus;
     private int intBonus;
 
-    public Ring(
-            String name,
-            int strBonus,
-            int intBonus
-    ) {
+    public Ring(String name, int strBonus, int intBonus) {
         this.name = name;
         this.strBonus = strBonus;
         this.intBonus = intBonus;

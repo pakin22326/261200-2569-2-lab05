@@ -5,11 +5,7 @@ public class Boots implements Accessory {
     private int agiBonus;
     private int speedBonus;
 
-    public Boots(
-            String name,
-            int agiBonus,
-            int speedBonus
-    ) {
+    public Boots(String name, int agiBonus, int speedBonus) {
         this.name = name;
         this.agiBonus = agiBonus;
         this.speedBonus = speedBonus;
