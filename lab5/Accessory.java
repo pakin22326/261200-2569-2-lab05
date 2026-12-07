@@ -1,7 +1,12 @@
 public interface Accessory {
+
     String getName();
 
-    void applyEffect(Character character);
+    int getStrBonus();
 
-    void removeEffect(Character character);
+    int getIntBonus();
+
+    int getAgiBonus();
+
+    int getMovementSpeedBonus();
 }

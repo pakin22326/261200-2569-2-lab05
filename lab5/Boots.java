@@ -1,41 +1,37 @@
 public class Boots implements Accessory {
 
     private String name;
-
     private int agiBonus;
-    private int speedBonus;
+    private int movementSpeedBonus;
 
-    public Boots(String name, int agiBonus, int speedBonus) {
+    public Boots(String name, int agiBonus, int movementSpeedBonus) {
         this.name = name;
         this.agiBonus = agiBonus;
-        this.speedBonus = speedBonus;
+        this.movementSpeedBonus = movementSpeedBonus;
     }
 
     @Override
     public String getName() {
-
         return name;
     }
 
     @Override
-    public void applyEffect(Character character) {
-
-        AbstractCharacter c = (AbstractCharacter) character;
-
-        c.increaseAGI(agiBonus);
-        c.increaseMovementSpeed(speedBonus);
-
-        System.out.println(name + " increases AGI by " + agiBonus + " and Movement Speed by " + speedBonus);
+    public int getStrBonus() {
+        return 0;
     }
 
     @Override
-    public void removeEffect(Character character) {
+    public int getIntBonus() {
+        return 0;
+    }
 
-        AbstractCharacter c = (AbstractCharacter) character;
+    @Override
+    public int getAgiBonus() {
+        return agiBonus;
+    }
 
-        c.decreaseAGI(agiBonus);
-        c.decreaseMovementSpeed(speedBonus);
-
-        System.out.println(name + " effect removed.");
+    @Override
+    public int getMovementSpeedBonus() {
+        return movementSpeedBonus;
     }
 }

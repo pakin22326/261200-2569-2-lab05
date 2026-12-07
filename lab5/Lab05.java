@@ -10,9 +10,11 @@ public class Lab05 {
         Ring magicRing = new Ring("Magic Ring", 5, 10);
         Boots speedBoots = new Boots("Swift Boots", 3, 5);
 
+
         System.out.println("===== INITIAL STATUS =====");
         wizard.getStatus();
         knight.getStatus();
+
 
 
         System.out.println("\n===== EQUIP ACCESSORIES =====");

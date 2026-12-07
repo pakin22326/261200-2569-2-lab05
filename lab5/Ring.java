@@ -1,7 +1,6 @@
 public class Ring implements Accessory {
 
     private String name;
-
     private int strBonus;
     private int intBonus;
 
@@ -13,27 +12,26 @@ public class Ring implements Accessory {
 
     @Override
     public String getName() {
-
         return name;
     }
 
     @Override
-    public void applyEffect(Character character) {
-
-        AbstractCharacter c = (AbstractCharacter) character;
-
-        c.increaseSTR(strBonus);
-        c.increaseINT(intBonus);
-
-        System.out.println(name + " increases STR by " + strBonus + " and INT by " + intBonus);
+    public int getStrBonus() {
+        return strBonus;
     }
 
     @Override
-    public void removeEffect(Character character) {
+    public int getIntBonus() {
+        return intBonus;
+    }
 
-        AbstractCharacter c = (AbstractCharacter) character;
-        c.decreaseSTR(strBonus);
-        c.decreaseINT(intBonus);
-        System.out.println(name + " effect removed.");
+    @Override
+    public int getAgiBonus() {
+        return 0;
+    }
+
+    @Override
+    public int getMovementSpeedBonus() {
+        return 0;
     }
 }

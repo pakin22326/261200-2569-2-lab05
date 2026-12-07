@@ -45,15 +45,28 @@ public abstract class AbstractCharacter implements Character {
 
     @Override
     public void equip(Accessory accessory) {
+
         accessories.add(accessory);
-        accessory.applyEffect(this);
+
+        str += accessory.getStrBonus();
+        intel += accessory.getIntBonus();
+        agi += accessory.getAgiBonus();
+        movementSpeed += accessory.getMovementSpeedBonus();
+
         System.out.println(name + " equipped " + accessory.getName());
     }
 
     @Override
     public void unequip(Accessory accessory) {
+
         if (accessories.remove(accessory)) {
-            accessory.removeEffect(this);
+
+            str -= accessory.getStrBonus();
+            intel -= accessory.getIntBonus();
+            agi -= accessory.getAgiBonus();
+            movementSpeed -= accessory.getMovementSpeedBonus();
+
+            System.out.println(name + " unequipped " + accessory.getName());
         }
     }
 
@@ -68,35 +81,4 @@ public abstract class AbstractCharacter implements Character {
         System.out.println("MovementSpeed: " + movementSpeed);
     }
 
-    public void increaseSTR(int amount) {
-        str += amount;
-    }
-
-    public void decreaseSTR(int amount) {
-        str -= amount;
-    }
-
-    public void increaseINT(int amount) {
-        intel += amount;
-    }
-
-    public void decreaseINT(int amount) {
-        intel -= amount;
-    }
-
-    public void increaseAGI(int amount) {
-        agi += amount;
-    }
-
-    public void decreaseAGI(int amount) {
-        agi -= amount;
-    }
-
-    public void increaseMovementSpeed(int amount) {
-        movementSpeed += amount;
-    }
-
-    public void decreaseMovementSpeed(int amount) {
-        movementSpeed -= amount;
-    }
 }
