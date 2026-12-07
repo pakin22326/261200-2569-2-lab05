@@ -15,8 +15,7 @@ public class Knight extends AbstractCharacter {
         int damage = attackPower + str;
 
         System.out.println(
-                name + " swings sword for " + damage + " damage!"
-        );
+                name + " swings sword for " + damage + " damage!");
 
         target.takeDamage(damage);
     }
@@ -38,9 +37,7 @@ public class Knight extends AbstractCharacter {
             amount = amount / 2;
             shieldBlocking = false;
 
-            System.out.println(
-                    name + " blocks the attack! Damage reduced."
-            );
+            System.out.println(name + " blocks the attack! Damage reduced.");
         }
 
         super.takeDamage(amount);
